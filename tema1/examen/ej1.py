@@ -91,7 +91,8 @@ def agregarVideojuego(tree, root):
         puntuacion = input("Introduce la puntuación: ")
         precio = input("Introduce el precio: ")
         anoLanzamiento = input("Introduce el año de lanzamiento: ")
-
+    
+    print(type(puntuacion))
     videojuego = etree.SubElement(root, "videojuego")
     videojuego.set("plataforma", plataforma)
     videojuegos = root.findall("videojuego")

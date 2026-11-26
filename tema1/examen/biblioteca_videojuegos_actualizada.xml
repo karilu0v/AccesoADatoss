@@ -7,4 +7,4 @@
     <precio>432.3</precio>
     <puntuacion>3</puntuacion>
   </videojuego>
-<videojuego plataforma="e" id="2"><titulo>e</titulo><anoLanzamiento>2013</anoLanzamiento><genero>3</genero><precio>3</precio><puntuacion>3</puntuacion></videojuego></biblioteca>
+<videojuego plataforma="pc" id="2"><titulo>love</titulo><anoLanzamiento>2012</anoLanzamiento><genero>e</genero><precio>32</precio><puntuacion>5</puntuacion></videojuego></biblioteca>

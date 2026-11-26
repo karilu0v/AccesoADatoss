@@ -14,6 +14,9 @@ with sqlite3.connect("prueba.db") as conn:
     cur.executescript(SCHEMA)
     print("Esquema creado")
 
+def modificar_nota():
+    
+
 def borrar_nota():
     id_borrar= input("ingrese el id de la nota a borrar:\n")
     try:
@@ -63,7 +66,7 @@ def menu():
         print("1.- Crear Nota")
         print("2.- Imprimir Nota")
         print("3.- Borrar Nota")
-        
+        print("4.- Modificar Nota")
         print("5.-FIN")
         opcion = input("Elige la opción que quieras realizar: ")
         try:
@@ -81,6 +84,9 @@ def menu():
             case 2:
                 print("IMPRIMIR NOTA")
                 imprimir_notas()
+             case 4:
+                print("MODIFICAR NOTA")
+                modificar_nota()
             case 5:
                 fin = True
                 print("bye :D")
