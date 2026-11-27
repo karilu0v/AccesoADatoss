@@ -27,3 +27,4 @@ for f in ficheros:
     if f.exists() and f.is_file():
         f.unlink()
 print("archivos borrados")
+

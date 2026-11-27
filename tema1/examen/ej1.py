@@ -21,6 +21,9 @@ def precioValido(respuesta):
         return numero >= 0
     except ValueError:
         return False
+    
+def plataformaValida(respuesta):
+    return respuesta in ["pc", "playstation", "xbox", "nintendo", "movil"]
 
 
 def crearBiblioteca():
@@ -79,6 +82,8 @@ def videojuegoMejorPuntuado(tree, root):
         print("El videojuego con mejor puntuación es:", mejor_videojuego.find("titulo").text)
     
 def agregarVideojuego(tree, root):
+   # tree root
+   
     titulo = input("Introduce el título: ")
     plataforma = input("Introduce la plataforma: ")
     anoLanzamiento = input("Introduce el año de lanzamiento¡: ")
@@ -92,8 +97,12 @@ def agregarVideojuego(tree, root):
         precio = input("Introduce el precio: ")
         anoLanzamiento = input("Introduce el año de lanzamiento: ")
 
+    # creación del elemento videojuego y sus subelementos
     videojuego = etree.SubElement(root, "videojuego")
     videojuego.set("plataforma", plataforma)
+    videojuegos = root.findall("videojuego")
+    for i,v in enumerate(videojuegos):
+        v.set("id", str(i + 1))
     titulo_elem = etree.SubElement(videojuego, "titulo")
     titulo_elem.text = titulo
     anoLanzamiento_elem = etree.SubElement(videojuego, "anoLanzamiento")
