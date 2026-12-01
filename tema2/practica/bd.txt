@@ -1,0 +1,41 @@
+CREATE TABLE IF NOT EXISTS juegos (
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	nombre TEXT NOT NULL
+); 
+
+CREATE TABLE IF NOT EXISTS expansiones (
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	juego_id INTEGER NOT NULL REFERENCES juegos(id),
+	nombre TEXT NOT NULL,
+	fecha_lanzamiento TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS cartas (
+	id INTEGER PRIMARY KEY AUTOINCREMENT,
+	expansion_id INTEGER NOT NULL REFERENCES expansion(id),
+	nombre TEXT NOT NULL,
+	rareza TEXT NOT NULL,
+	num_coleccion TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS inventario_cartas(
+	id INTEGER PRIMARY KEY AUTOINCREMENT
+	carta_id INTEGER NOT NULL REFERENCES cartas(id),
+	condicion TEXT NOT NULL  CHECK(condición IN ('NM', 'LP', 'MP', 'HP', 'DMG')),
+	idioma TEXT NOT NULL,
+	acabado TEXT NOT NULL,
+	precio_venta  REAL NOT NULL CHECK(precio_venta>=0),
+	stock INTEGER NOT NULL 
+);
+
+
+
+CREATE TABLE IF NOT EXISTS productos_sellados(
+	id INTEGER PRIMARY KEY AUTOINCREMENT
+	expansion_id INTEGER NOT NULL REFERENCES expansion(id),
+	tipo TEXT NOT NULL,
+	idioma TEXT NOT NULL,
+	precio_venta  REAL NOT NULL CHECK(precio_venta>=0),
+	stock INTEGER NOT NULL 
+
+);	
