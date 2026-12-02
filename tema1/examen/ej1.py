@@ -68,7 +68,7 @@ def listarGeneros(tree, root):
         
 def videojuegoMejorPuntuado(tree, root):
     videojuegos = root.findall("videojuego")
-    mejor_puntuacion = -1
+    mejor_puntuacion = -1.0
     for v in videojuegos:
         puntuacion = v.find("puntuacion").text
         try:
@@ -96,13 +96,22 @@ def agregarVideojuego(tree, root):
         puntuacion = input("Introduce la puntuación: ")
         precio = input("Introduce el precio: ")
         anoLanzamiento = input("Introduce el año de lanzamiento: ")
+<<<<<<< HEAD
 
     # creación del elemento videojuego y sus subelementos
+=======
+    
+    print(type(puntuacion))
+>>>>>>> ec12f7d599d705f74acb0e89d8129def4151ffc3
     videojuego = etree.SubElement(root, "videojuego")
     videojuego.set("plataforma", plataforma)
     videojuegos = root.findall("videojuego")
     for i,v in enumerate(videojuegos):
+<<<<<<< HEAD
         v.set("id", str(i + 1))
+=======
+        v.set("id", str(i+1))
+>>>>>>> ec12f7d599d705f74acb0e89d8129def4151ffc3
     titulo_elem = etree.SubElement(videojuego, "titulo")
     titulo_elem.text = titulo
     anoLanzamiento_elem = etree.SubElement(videojuego, "anoLanzamiento")

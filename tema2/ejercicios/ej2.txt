@@ -1,0 +1,8 @@
+1. connect() Abre la conexión con el motor o fichero
+2. cursor() Crea el objeto con el que se lanza SQL
+3. execute() Lanza una sentencia con parámetros
+4. fetchall() Devuelve todas las filas que quedan
+5. commit()  Confirma los cambios de la transacción
+6. rollback() Deshace los cambios de la transacción
+7. close() Libera la conexión
+ 

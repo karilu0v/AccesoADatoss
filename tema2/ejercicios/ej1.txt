@@ -1,0 +1,15 @@
+• a) Un protocolo de acceso a datos define cómo se piden las consultas y cómo se
+devuelven los resultados. 
+v
+• b) Si dos conectores cumplen DB-API 2.0, el código cambia poco al cambiar de motor.
+v
+• c) En sqlite3, with conn: cierra la conexión al salir del bloque.
+Falsa (F). En sqlite3, el bloque with conn: gestiona la transacción (hace commit o rollback), pero no cierra la conexión (debe llamarse explícitamente a conn.close()).
+• d) En mysql-connector-python, with conn: hace commit al salir.
+Falsa (F). En mysql-connector-python, el bloque with conn: cierra la conexión al salir (y hace rollback si hubo cambios sin confirmar), pero no hace commit automático.
+• e) El marcador de parámetros es ? en SQLite y %s en MySQL.
+v
+• f) Un DELETE sin WHERE borra todas las filas de la tabla.
+v
+• g) SQLite permite crear procedimientos almacenados con CREATE PROCEDURE.
+Falsa (F). SQLite es una base de datos embebida sin servidor y no soporta procedimientos almacenados (CREATE PROCEDURE)

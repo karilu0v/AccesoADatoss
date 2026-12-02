@@ -1,0 +1,15 @@
+¿SQLite o MySQL?
+Clasifica cada situación según el motor que elegirías y justifica la elección en una frase.
+Se pide
+• a) Una aplicación de escritorio que se instala en un portátil sin conexión.
+• b) Una web con 40 empleados que consultan y modifican datos a la vez.
+• c) Los tests automáticos de tu proyecto, que deben empezar siempre desde cero.
+• d) Una app móvil que guarda las partidas del usuario en el propio dispositivo.
+• e) Un sistema con usuarios, contraseñas y permisos distintos.
+
+Respuestas:
+• a) SQLite. Es una base de datos embebida que se guarda en un único archivo local sin necesidad de instalar ni mantener un servidor en el equipo del usuario.
+• b) MySQL. Está diseñado como un sistema cliente-servidor capaz de gestionar múltiples conexiones y escrituras simultáneas sin bloquear toda la base de datos.
+• c) SQLite. Permite crear bases de datos efímeras directamente en memoria (:memory:), lo que garantiza pruebas ultrarrápidas y un entorno limpio en cada ejecución.
+• d) SQLite. Es el motor estándar integrado de forma nativa en los sistemas operativos móviles por su bajo consumo de recursos y almacenamiento local autónomo.
+• e) MySQL. Incluye un sistema integrado de gestión de cuentas, autenticación y control de privilegios granulares por usuario, del cual carece SQLite.
